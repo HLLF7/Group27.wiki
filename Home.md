@@ -92,7 +92,7 @@ Annual income:80000CMB
 </table>
 
 <table>
-   <tr>
+   <tr>[Gantt chart](https://we.tl/t-kqon1nhHfw)
 **Meeting report **
 ***
-**G antt chart**
+**Gantt chart**
