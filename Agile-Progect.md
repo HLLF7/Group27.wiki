@@ -35,3 +35,8 @@ This is our agile project ,our group is 27
 
 [Agile Gantt chart](https://ufile.io/5pds1046)
 ![甘特.jpg](https://i.loli.net/2021/11/14/5vlFfkdsNphqPeU.jpg)
+| ID |Date raised  |Risk description|Likelihood of the risk occurring|Impact if the risk occurs|Severity_Rating based on impact & likelihood._|Owner_Person who will manage the risk._|Mitigating action_Actions to mitigate the risk e.g. reduce the likelihood._|Status|Useful resources|
+|--|--|--|--|--|--|--|--|--|--
+|  |  ||||||||||||
+|1  |[03-06-2021] |Project purpose and need is not well-defined.|Medium|Low|High|Project Sponsor|Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID.|Open|[https://www.stakeholdermap.com/project-templates/business-case-template.html](https://www.stakeholdermap.com/project-templates/business-case-template.html)|
+
