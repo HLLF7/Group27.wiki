@@ -1,4 +1,3 @@
-Welcome to the e-shopping wiki!
 # Welcome to the e-shopping wiki!
 
 **Introduction**
