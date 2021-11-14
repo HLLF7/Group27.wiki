@@ -23,65 +23,15 @@ This is our agile project ,our group is 27
 [repo](https://ufile.io/4lg1ix0s) [repo2](https://ufile.io/3ezpcn8u) [repo3](https://ufile.io/ugkipmc5)
 
 ***
-**Motivations:**
 
- -Became the number one band in Japan.
-***
-**Obstacles:**
+## Iteration 2
 
- 
+### Resource Needs Template
 
- - Challenges:write good popular music and boost album sales.need to beat some hot bands that already have a certain number of fans.The band members were imbalances in their music.
-***
-**Frustratio/).
-***
+[resource_needs](https://ufile.io/cpjh0u15) 
+![resource_needs.jpg](https://i.loli.net/2021/11/14/wg7l3akzv98Ujq5.jpg)
 
-**Resource list**
-<table>
-   <tr>
-        <td colspan="2">Deliverable</td>
-        <td rowspan="2">Resource name </td>
-        <td rowspan="2">Amount of resource required in (hours) or (number of items) </td>
-        <td rowspan="2">Cost </td>
-   <tr>
-      <td>Tasks </td>
-      <td>Description </td>
-      <td>
-   <tr>
-      <td>2.1</td>
-      <td>Planning – Make a powerpoint presentation </td>
-      <td>With friends(home) </td>
-      <td> 4hours </td>
-      <td>4x50$= 200$  </td>
-   </tr>
-   <tr>
-      <td>3.0 </td>
-      <td>Make a data query </td>
-      <td>Laptop </td>
-      <td>4laptop </td>
-      <td>4x500$ =2000$</td>
-   </tr>
-   <tr>
-      <td>…… </td>
-      <td>… </td>
-      <td></td>
-      <td></td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>Total </td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>2200$ NZ </td>
-   </tr>
-   <tr>
-      <td></td>
-   </tr>
-</table>
+### Gantt chart template
 
-<table>
-   <tr>[Gantt chart](https://we.tl/t-kqon1nhHfw)
-**Meeting report **
-***
-**Gantt chart**
+[Agile Gantt chart](https://ufile.io/5pds1046)
+![甘特.jpg](https://i.loli.net/2021/11/14/5vlFfkdsNphqPeU.jpg)
