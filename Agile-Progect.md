@@ -8,29 +8,19 @@ This is our agile project ,our group is 27
  - Jennie
  - Echo
 ***
+## Iteration 1
 
-**Stakeholder register**
-| Zoey | role | power | interest | requirements | 
---------|--------|--------|--------|--------|
-Tom | CEO| H|H| H
+### Group meeting Report template
 
+[Group meeting Report template](https://ufile.io/1tx37zjn)
 
-***
+### Stakeholder register
 
-**Persona**
-Because we didn't save the markdown before so we just only have one person we had did. And theother were become html which we have update
+[Stakeholder register sample](https://ufile.io/fsroyzvb)
 
-* Tai
-![tai.jpg](https://i.loli.net/2021/09/24/aFROZA7vxzfVnYw.jpg)
-***
-**Age**：23
-Gender:Male
-Occupation：Drummer
-Status：Single
-Location：Tokyo,Japan
-Job title: Bandsman
-Highest level of education:University graduated
-Annual income:80000CMB
+### Meeting repo
+
+[repo](https://ufile.io/4lg1ix0s) [repo2](https://ufile.io/3ezpcn8u) [repo3](https://ufile.io/ugkipmc5)
 
 ***
 **Motivations:**
